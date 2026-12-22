@@ -18,6 +18,7 @@ is migrated.
 | `staterecon/` | Go tooling: `dumpcheck` (state-root verification of the dump and the allocation, run before genesis), and for post-migration reconciliation `staterecon` (accounts), `tokenrecon` (tokens), `tokensync` (explorer token metadata). See [staterecon/README.md](staterecon/README.md). |
 | `soul-verification/` | Hardhat/Mocha RPC tests comparing SoulDrop / Soul registry state between the pre-migration and post-migration deployments. See [soul-verification/README.md](soul-verification/README.md). |
 | `docs/` | Step-by-step migration runbooks and the verification runbook. |
+| `audits/` | Third-party security audit reports. See [Audits](#audits). |
 
 ## Which runbook to use
 
@@ -55,6 +56,12 @@ allocation instead of merging it, so the OP Stack predeploys that `op-deployer` 
 base allocation – and upstream OP Stack tooling ships no equivalent. It is required. What is *not*
 required when `op-node` is used is `scripts/insert-alloc-into-config.mjs`: `op-node` regenerates
 `genesis.json` and `rollup.json` together, so the block 0 hash stays consistent automatically.
+
+## Audits
+
+| Auditor | Report |
+| --- | --- |
+| HackenProof | [audits/hackenproof-audit-report.pdf](audits/hackenproof-audit-report.pdf) |
 
 ## Prerequisites
 
